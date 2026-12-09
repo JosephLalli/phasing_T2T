@@ -776,11 +776,12 @@ def python_packages_text() -> str:
 def data_sources_text() -> str:
     return """# Data Sources
 
-Primary data and code links associated with the preprint:
+Primary data and code links associated with the publication:
 
+- Published article: https://doi.org/10.1038/s41588-026-02860-z
 - bioRxiv preprint: https://www.biorxiv.org/content/10.1101/2025.02.24.639687v1
-- Current code and input Zenodo record (available after publication): https://doi.org/10.5281/zenodo.23308197
-- T2T-CHM13 panels and recombination maps (available after publication): https://doi.org/10.5281/zenodo.23289633
+- Current code and input Zenodo record: https://doi.org/10.5281/zenodo.23308197
+- T2T-CHM13 panels and recombination maps: https://doi.org/10.5281/zenodo.23289633
 - GitHub repository: https://github.com/JosephLalli/phasing_T2T
 - Public HPRC panel path from the preprint Data/Code tab:
   https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=T2T/CHM13/assemblies/variants/1000_Genomes_Project/chm13v2.0/Phased_SHAPEIT5_v1.1/
