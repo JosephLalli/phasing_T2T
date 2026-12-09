@@ -1,5 +1,5 @@
 # Python dependencies for the phasing_T2T analysis pipeline.
-# These versions were used to produce the results in Lalli et al. 2025.
+# These versions were used to produce the results in Lalli et al. 2026.
 # Install with: pip install -r requirements.txt
 polars==1.29.0
 pandas==2.2.3

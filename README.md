@@ -13,7 +13,7 @@
 
 This repository contains CHM13v2-aligned 1000 Genomes Project (1KGP) variant data ([Rhie et al 2023](https://www.nature.com/articles/s41586-023-06457-y)) that have been computationally phased using SHAPEIT5 ([Hofmeister et al 2023](https://www.nature.com/articles/s41588-023-01415-w)). Phased panels (both unrelated 2504 member panels and full 3202 member panels) are available at the [T2T/HPRC aws bucket](https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=T2T/CHM13/assemblies/variants/1000_Genomes_Project/chm13v2.0/Phased_SHAPEIT5_v1.1/).
 
-Code and figure inputs are archived on [Zenodo](https://doi.org/10.5281/zenodo.17178669). Use the code and inputs described below to generate the current figures. Please cite our preprint, [Lalli et al. 2025](https://www.biorxiv.org/content/10.1101/2025.02.24.639687v1).
+Code and figure inputs are archived on [Zenodo](https://doi.org/10.5281/zenodo.17178669). Use the code and inputs described below to generate the current figures. Please cite the published article: Lalli, J. L., Bortvin, A. N., McCoy, R. C. & Werling, D. M. A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation. *Nature Genetics* (2026). https://doi.org/10.1038/s41588-026-02860-z.
 
 Code used to generate T2T recombination maps can be found at [1kgp_chm13_maps](https://github.com/mccoy-lab/1kgp_chm13_maps).
 
